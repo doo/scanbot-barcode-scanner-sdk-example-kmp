@@ -2,7 +2,7 @@ Open Source libraries used in the Scanbot Barcode Scanner SDK for Kotlin Multipl
 
 //-------------------------------------------------------------
 
-Open Source libraries used in the Scanbot Barcode Scanner SDK for Android version 10.0.0
+Open Source libraries used in the Scanbot Barcode Scanner SDK for Android version 11.0.0
 
 CWAC-Camera
 
@@ -3244,9 +3244,9 @@ Version 1.1.0
    See the License for the specific language governing permissions and
    limitations under the License.
 
-//--------------------------------------------------------------------------
+---------------------------------------------------------------------------------------
 
-Open Source libraries used in ScanbotBarcodeScannerSDK for iOS version 10.0.1:
+Open Source libraries used in ScanbotBarcodeScannerSDK for iOS version 11.0.0:
 
 +-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
 
