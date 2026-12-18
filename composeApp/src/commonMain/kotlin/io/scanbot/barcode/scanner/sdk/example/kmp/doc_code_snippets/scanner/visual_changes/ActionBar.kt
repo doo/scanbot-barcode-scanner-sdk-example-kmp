@@ -14,16 +14,16 @@ fun rtuUiActionBarConfiguration(): BarcodeScannerScreenConfiguration {
     // Create configuration object.
     val config = BarcodeScannerScreenConfiguration().apply {
 
-        // Hide/unhide the flash button.
-        actionBar.flashButton.visible = true
+        // Hide/unhide the torch button.
+        actionBar.torchButton.visible = true
 
-        // Configure the inactive state of the flash button.
-        actionBar.flashButton.backgroundColor = ScanbotColor("#0000007A")
-        actionBar.flashButton.foregroundColor = ScanbotColor("#FFFFFF")
+        // Configure the inactive state of the torch button.
+        actionBar.torchButton.backgroundColor = ScanbotColor("#0000007A")
+        actionBar.torchButton.foregroundColor = ScanbotColor("#FFFFFF")
 
-        // Configure the active state of the flash button.
-        actionBar.flashButton.activeBackgroundColor = ScanbotColor("#FFCE5C")
-        actionBar.flashButton.activeForegroundColor = ScanbotColor("#000000")
+        // Configure the active state of the torch button.
+        actionBar.torchButton.activeBackgroundColor = ScanbotColor("#FFCE5C")
+        actionBar.torchButton.activeForegroundColor = ScanbotColor("#000000")
 
         // Hide/unhide the zoom button.
         actionBar.zoomButton.visible = true

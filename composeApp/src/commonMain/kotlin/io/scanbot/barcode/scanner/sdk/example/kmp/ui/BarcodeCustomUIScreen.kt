@@ -68,7 +68,10 @@ fun BarcodeCustomUIScreen(
 
     val scannerConfiguration = remember {
         BarcodeScannerConfiguration(
-            engineMode = BarcodeScannerEngineMode.NEXT_GEN, returnBarcodeImage = true
+            engineMode = BarcodeScannerEngineMode.NEXT_GEN,
+            returnBarcodeImage = true,
+            optimizedForOverlays = true,
+            lowLatencyTracking = true,
         )
     }
 
