@@ -266,6 +266,10 @@ fun ArOverlayConfigurationExample() {
     BarcodeScannerCustomUI(
         modifier = Modifier.fillMaxSize(),
         arOverlayConfiguration = configuration,
+        scannerConfiguration = BarcodeScannerConfiguration(
+            optimizedForOverlays = true,
+            lowLatencyTracking = true,
+        ),
         onBarcodesDetected = { barcodes ->
             // Handle barcodes
         },
@@ -297,6 +301,10 @@ fun CustomBarcodeOverlayExample() {
     BarcodeScannerCustomUI(
         modifier = Modifier.fillMaxSize(),
         arOverlayConfiguration = configuration,
+        scannerConfiguration = BarcodeScannerConfiguration(
+            optimizedForOverlays = true,
+            lowLatencyTracking = true,
+        ),
         onBarcodesDetected = { barcodes ->
             // Handle barcodes
         })

@@ -8,6 +8,7 @@ import io.scanbot.sdk.compose.barcode.ArOverlayPolygonConfiguration
 import io.scanbot.sdk.compose.barcode.ArOverlayTextConfiguration
 import io.scanbot.sdk.compose.barcode.BarcodeOverlayTextFormat
 import io.scanbot.sdk.compose.barcode.ui.BarcodeScannerCustomUI
+import io.scanbot.sdk.kmp.barcode.BarcodeScannerConfiguration
 import io.scanbot.sdk.kmp.ui_v2.common.ScanbotColor
 
 /*
@@ -29,6 +30,10 @@ fun BasicArOverlayBarcodeScanner() {
     BarcodeScannerCustomUI(
         modifier = Modifier.fillMaxSize(),
         arOverlayConfiguration = configuration,
+        scannerConfiguration = BarcodeScannerConfiguration(
+            optimizedForOverlays = true,
+            lowLatencyTracking = true,
+        ),
         onBarcodesDetected = { barcodes ->
             // Handle detected barcodes
         })
@@ -52,6 +57,10 @@ fun ArOverlayBarcodeScanner() {
     BarcodeScannerCustomUI(
         modifier = Modifier.fillMaxSize(),
         arOverlayConfiguration = configuration,
+        scannerConfiguration = BarcodeScannerConfiguration(
+            optimizedForOverlays = true,
+            lowLatencyTracking = true,
+        ),
         onBarcodesDetected = { barcodes ->
             // Handle detected barcodes
         })
@@ -72,6 +81,10 @@ fun ArOverlayTapBarcodeScanner() {
     BarcodeScannerCustomUI(
         modifier = Modifier.fillMaxSize(),
         arOverlayConfiguration = configuration,
+        scannerConfiguration = BarcodeScannerConfiguration(
+            optimizedForOverlays = true,
+            lowLatencyTracking = true,
+        ),
         onBarcodesDetected = { barcodes ->
             // Handle detected barcodes
         },
